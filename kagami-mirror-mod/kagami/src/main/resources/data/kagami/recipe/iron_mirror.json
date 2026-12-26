@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "GGG",
+    "GXG",
+    "GGG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "X": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "kagami:iron_mirror",
+    "count": 4
+  }
+}

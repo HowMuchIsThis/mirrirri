@@ -1,0 +1,7 @@
+{
+  "block.kagami.copper_mirror": "銅の鏡（反射1回）",
+  "block.kagami.iron_mirror": "鉄の鏡（反射2回）",
+  "block.kagami.gold_mirror": "金の鏡（反射4回）",
+  "block.kagami.diamond_mirror": "ダイヤの鏡（反射8回）",
+  "block.kagami.infinity_mirror": "合わせ鏡の結晶（反射16回）"
+}

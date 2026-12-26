@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "kagami",
+  "version": "${version}",
+  "name": "Kagami Mirrors",
+  "description": "Mirror blocks with ray traced reflections",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.kagami.Kagami"],
+    "client": ["dev.kagami.client.KagamiClient"]
+  },
+  "mixins": [{ "config": "kagami.client.mixins.json", "environment": "client" }],
+  "depends": { "fabricloader": ">=0.19.0", "minecraft": "~26.1", "java": ">=25", "fabric-api": "*" }
+}
